@@ -13,7 +13,7 @@
 # **User Selecting _Computer Science_ in Courses:**
 ![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment1/Documentation/2.png)
 
-# **User Selecting _Bachelors_ in Education:**
+# **User Selecting _Master's_ in Education:**
 ![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment1/Documentation/3.png)
 
 # **User Selecting _Spring_ in Semester:**
