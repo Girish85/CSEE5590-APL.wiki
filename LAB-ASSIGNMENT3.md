@@ -29,18 +29,18 @@
 # **Code snippets for YouTweet Search Page:**
 
 Giving YouTube Data api credentials in a js file and performing Search using query:
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/1.png)
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/01.png)
 
 Styling the header and body for search page using :
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/2.png)
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/02.png)
 
 ## **Code Snippet for YouTweet Friends Page:**
 
 Declaring and Defining nodes and links Programatically in script and adding them to body of page dynamically from script:
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/3.png)
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/03.png)
 
 # **Styling for Nodes and Links by defining circle with radius and color and also stroke color and width:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/4.png)
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/04.png)
 
                                     Thankyou
 
