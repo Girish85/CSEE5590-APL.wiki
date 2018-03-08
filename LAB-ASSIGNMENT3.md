@@ -8,29 +8,39 @@
 **Youtweet App** is a web application that provides services like performing a search on YouTube with a Key Word using YouTube data api and also representing friends of an user through twitter api in a visually cool way using D3.js.
 # **Here is the Work flow of this application:**
 
-# **User Registers:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment2/Documentation/1.png)
+# **YouTweet Search Page:**
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/11.png)
 
-# **User Login:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment2/Documentation/2.png)
+# **User Entering Keywords:**
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/12.png)
 
-# **Home Page:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment2/Documentation/3.png)
+# **Displaying Search results from Youtube:**
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/13.png)
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/14.png)
 
-# **User selects source and key term:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment2/Documentation/4.png)
+# **Playing the video selected by User:**
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/15.png)
 
-# **NEWS based on user selection:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment2/Documentation/5.png)
+# **YouTweet Friend's list using twitter api and D3.js:**
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/16.png)
 
-# **User redirected after clicking image:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment2/Documentation/6.png)
+# Code Snippets:
+***
+# **Code snippets for YouTweet Search Page:**
 
-## **Here is the Tic-Tac-Toe Game:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment2/Documentation/7.png)
+Giving YouTube Data api credentials in a js file and performing Search using query:
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/1.png)
 
-# **Result of Tic-Tac-Toe Game**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment2/Documentation/8.png)
+Styling the header and body for search page using :
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/2.png)
+
+## **Code Snippet for YouTweet Friends Page:**
+
+Declaring and Defining nodes and links Programatically in script and adding them to body of page dynamically from script:
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/3.png)
+
+# **Styling for Nodes and Links by defining circle with radius and color and also stroke color and width:**
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/4.png)
 
                                     Thankyou
 
