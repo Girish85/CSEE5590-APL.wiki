@@ -34,21 +34,27 @@
 # **User Clicks Signup:**
 ![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment4/Documentation/8.jpg)
 
+# **User is directed to Home Page:**
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment4/Documentation/9.jpg)
 
 # Code Snippets:
 ***
 # **Code snippets for Launching Page:**
 
 # **Using Viewflipper:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/01.PNG)
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment4/Documentation/flip.PNG)
+
+# JAVA
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment4/Documentation/flip2.PNG)
+
 
 # **Styling the Buttons:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment3/Documentation/02.PNG)
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment4/Documentation/style.PNG)
 
 ## **Code Snippet for Signup Page:**
 
 # **Styling Button:**
-![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment4/Documentation/style.PNG)
+![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment4/Documentation/style3.PNG)
 
 # **Code Snippet for Login Page:**
 
