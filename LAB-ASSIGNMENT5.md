@@ -1,7 +1,7 @@
 # **Welcome to the Lab Assignment - 5**
 # Student Name : Girish Kumar Reddy Nagella
 
-## **Existing Problem:
+## **Existing Problem:**
 Here the problem is to:
 •	Complete the Pedometer application and track the steps and
 •	Perform Facial analysis on any image with users.
@@ -40,6 +40,7 @@ Here the problem is to:
 
 # **Main Activity:**
 ![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment5/Documentation/c1.PNG)
+
 ## **Code Snippet for FaceAnalyze:**
 
 # **API Credentials for IBM Watson:**
