@@ -6,7 +6,7 @@ Here the problem is to:
 •	Complete the Pedometer application and track the steps and
 •	Perform Facial analysis on any image with users.
 
-## **Here is the StepCounter app for USERS**
+# **Here is the StepCounter app for USERS**
 
 # StepCounter App:
 ***
@@ -21,7 +21,7 @@ Here the problem is to:
 # **Stop Pedometer:**
 ![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment5/Documentation/3.jpg)
 
-## **Here is the FaceAnalyze app for USERS**
+# **Here is the FaceAnalyze app for USERS**
 
 # FaceAnalyze App:
 ***
@@ -41,7 +41,7 @@ Here the problem is to:
 # **Main Activity:**
 ![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment5/Documentation/c1.PNG)
 
-## **Code Snippet for FaceAnalyze:**
+# **Code Snippets for FaceAnalyze:**
 
 # **API Credentials for IBM Watson:**
 ![Home](https://github.com/Girish85/CSEE5590-APL/blob/master/Lab_Assignment5/Documentation/c2.PNG)
